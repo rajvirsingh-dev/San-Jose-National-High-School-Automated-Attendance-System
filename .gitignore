@@ -1,0 +1,17 @@
+# Python and Virtual Environments
+__pycache__/
+venv/
+env/
+.env
+
+# Node.js
+node_modules/
+package-lock.json
+
+# Database and Generated Files
+attendance.db
+SF2_Generated.xlsx
+
+# Face Data (Keep privacy secure!)
+data/registered_faces/*.pickle
+data/registered_faces/*.png

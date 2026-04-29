@@ -1,0 +1,271 @@
+/* Style for the entire application */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url(../assets/imgs/school_bg.png);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+/* Style for the App component container */
+.app {
+  width: 100%; /* Set width to 100% */
+  height: 100vh; /* Fix the height */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  margin:0; /* Remove margins */
+}
+
+/* Style for the MasterComponent container */
+.master-component {
+  display: flex;
+  margin: 50px;
+  height: 600px;
+}
+
+.school-logo {
+  background-image: url(../assets/imgs/school_logo.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50px;
+  width: 50px;
+  margin-right: 15px;
+  border-radius: 50%;
+  background-color: white;
+  flex-shrink: 0;
+}
+
+/* Style for the Webcam component container */
+.webcam {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img {
+  width: 800px;
+  height: 600px;
+  border: 4px solid #f1c40f;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  box-sizing: border-box;
+}
+
+video {
+  margin: auto; /* aligns element to center */
+  width: 800px; /*set the width*/
+  height: 600px; /*set the height*/
+  border: 4px solid #f1c40f;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  box-sizing: border-box;
+}
+
+
+canvas {
+  display: none; /* make the canvas not visible */
+}
+
+.buttons-container {
+  position: relative; /* This is the parent container */
+  flex-direction: column; /* stack them vertically */
+  margin-left: 30px; /* add a margin to separate them from the webcam container */
+  width: 230px;
+  height: 600px;
+  background: rgba(0, 0, 0, 0.4); /* sleek dark glassmorphism */
+  backdrop-filter: blur(8px);
+  border: 4px solid #f1c40f; /* SJNHS Gold frame */
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+  box-sizing: border-box;
+}
+
+
+.register-ok-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/accept_button.png)
+}
+
+.register-cancel-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/cancel_button.png)
+}
+
+.login-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/login_button.png)
+
+}
+
+.register-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/register_new_user_button.png)
+
+}
+
+.goback-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/go_back_button.png)
+
+}
+
+.download-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/download_logs_icon.png)
+
+}
+
+.login-container {
+  z-index: 2;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100px;
+}
+
+.goback-container {
+  position: absolute;
+  top: 400px;
+  left: 0;
+  width: 200px;
+  height: 100px;
+}
+
+.download-container {
+  position: absolute;
+  top: 200px;
+  left: 0;
+  width: 200px;
+  height: 100px;
+}
+
+.register-text-container {
+  width: 195px;
+  height: 50px;
+  position: absolute;
+  top: 80px;
+
+}
+
+.register-text {
+  width: 100%;
+  height: 100%;
+  font-size: 20px;
+}
+
+
+.register-ok-container {
+  position: absolute;
+  top: 200px;
+  left: 0;
+  width: 200px;
+  height: 100px;
+}
+
+.register-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 200px;
+}
+
+.register-cancel-container {
+  position: absolute;
+  top: 400px;
+  left: 0;
+  width: 200px;
+  height: 100px;
+}
+
+.login-button:hover {
+  background-color: white; /* Green */
+  color: black;
+}
+
+.register-ok:hover {
+  background-color: white; /* Green */
+  color: black;
+}
+
+.logout-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/logout_button.png)
+}
+
+.logout-button:hover {
+  background-color: white; /* Green */
+  color: black;
+}
+
+.logout-container {
+  z-index: 2;
+  position: absolute;
+  top: 200px;
+  left: 0;
+  width: 200px;
+  height: 100px;
+} 
+
+.admin-button {
+  transition-duration: 0.4s;
+  width:100%;
+  height: 200px;
+  font-size: 30px;
+  background-image: url(../assets/imgs/admin_button.png)
+}
+
+.admin-button:hover {
+  background-color: white; /* Green */
+  color: black;
+}
+
+.admin-container {
+  z-index: 2;
+  position: absolute;
+  top: 400px;
+  left: 0;
+  width: 200px;
+  height: 100px;
+} 
+
+
+
+.hidden {
+  visibility: hidden;
+  transition: visibility 0.05s;
+}
+
+.visible {
+  visibility: visible;
+  transition: visibility 0.5s;
+}
+
